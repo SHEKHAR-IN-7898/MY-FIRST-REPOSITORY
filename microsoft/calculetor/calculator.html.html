@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>calculator by shekhar</title>
+  <link ="stylesheet" href="style.html">
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #ff6600f3;
+    }
+    .calculator {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(156, 90, 90, 0.1);
+      background-color: #000000;
+      padding: 20px;
+    }
+    input[type="text"] {
+      width: 100%;
+      height: 100px;
+      font-size: 24px;
+      text-align: right;
+      margin-bottom: 20px;
+      padding-right: 10px;
+    }
+    button {
+      width 25% ; 
+      height: 40px;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+    div {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    button:nth-child(4n) {
+      background-color: #f39c12; /* Orange for operators */
+    }
+  
+    button 
+      button:nth-child(4n + 1) {
+        background-color: #3498db; /* Blue for numbers */
+      }
+      button:nth-child(4n + 2) {
+        background-color: #2ecc71; /* Green for numbers */
+      }
+      button:nth-child(4n + 3) {
+        background-color: #e74c3c; /* Red for numbers */
+      }
+      button:nth-child(4n + 4) {
+        background-color: #9b59b6; /* Purple for operators */
+      }
+       button{
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      button:hover {
+        opacity: 0.8;
+      }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>calculetor by shekkhar</h1>
+  <div class="calculator">
+    <input type="text" placeholder="0">
+    <div>
+      <button>ac</button>
+      <button>del</button>
+      <button>%</button>
+      <button>/</button>
+    </div>
+    <div>
+      <button>7</button>
+      <button>8</button>
+      <button>9</button>
+      <button>*</button>
+    </div>
+    <div>
+      <button>4</button>
+      <button>5</button>
+      <button>6</button>
+      <button>-</button>
+    </div>
+    <div>
+      <button>1</button>
+      <button>2</button>
+      <button>3</button>
+      <button>+</button>
+    </div>
+    <div>
+      <button>00</button>
+      <button>0</button>
+      <button>.</button>
+      <button>=</button>
+    </div>
+  </div>
+
+</body>
+</html>

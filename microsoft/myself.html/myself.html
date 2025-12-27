@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — About Me</title>
+
+  <!-- Basic SEO + social preview -->
+  <meta name="description" content="Personal page for Your Name — developer, designer, creator." />
+  <meta name="author" content="shekhar jaipale" />
+
+  <style>
+    :root{
+      --bg: #0f1724;
+      --card: #0b1220;
+      --muted: #98a0b3;
+      --accent: #7c3aed;
+      --glass: rgba(255,255,255,0.02);
+      --radius: 14px;
+      --maxw: 980px;
+      --gap: 20px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,#071026 0%, #071028 60%, #02101a 100%);
+      color:#e6eef8;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+      display:grid;
+      grid-template-columns: 320px 1fr;
+      gap:var(--gap);
+      align-items:start;
+    }
+
+    /* CARD (left) */
+    .profile{
+      background: linear-gradient(180deg,var(--card), rgba(255,255,255,0.02));
+      border-radius: var(--radius);
+      padding:22px;
+      box-shadow: 0 6px 30px rgba(2,6,23,0.6);
+      position:relative;
+      overflow:hidden;
+    }
+    .avatar {
+      width:120px;
+      height:120px;
+      border-radius:18px;
+      object-fit:cover;
+      display:block;
+      margin-bottom:18px;
+      border: 3px solid rgba(255,255,255,0.04);
+      background: linear-gradient(135deg,#12223588,#0b2e4388);
+    }
+    .name {
+      font-size:20px;
+      font-weight:700;
+      margin:0 0 6px 0;
+    }
+    .role {
+      color:var(--muted);
+      margin:0 0 12px 0;
+      font-size:13px;
+    }
+    .badges { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px }
+    .badge{
+      font-size:12px;
+      background:var(--glass);
+      padding:6px 10px;
+      border-radius:999px;
+      color:var(--muted);
+      border:1px solid rgba(255,255,255,0.02);
+    }
+    .contact{margin-top:10px; font-size:14px}
+    .contact a{color:#e6eef8; text-decoration:none}
+    .contact p{margin:6px 0; color:var(--muted)}
+
+    /* MAIN (right) */
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));
+      border-radius: var(--radius);
+      padding:22px;
+      box-shadow: 0 6px 30px rgba(2,6,23,0.5);
+      min-height:200px;
+    }
+    h2 { margin:0 0 12px 0; font-size:18px; }
+    p.lead { color:var(--muted); margin-top:0; margin-bottom:14px; line-height:1.6; }
+    .grid {
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap:14px;
+    }
+    .section {
+      background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.006));
+      padding:12px;
+      border-radius:10px;
+      border:1px solid rgba(255,255,255,0.02);
+    }
+    ul { padding-left:18px; margin:6px 0; color:var(--muted) }
+    li { margin:8px 0; line-height:1.45 }
+
+    /* Projects / buttons */
+    .projects { display:flex; flex-direction:column; gap:12px; margin-top:12px }
+    .project {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:12px;
+    }
+    .btn {
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 12px;
+      border-radius:10px;
+      background:linear-gradient(90deg,var(--accent),#5b21b6);
+      border:none;
+      color:white;
+      cursor:pointer;
+      text-decoration:none;
+      font-weight:600;
+      font-size:14px;
+    }
+    .secondary {
+      background:transparent;
+      border:1px solid rgba(255,255,255,0.06);
+      color:var(--muted);
+      padding:8px 10px;
+      border-radius:10px;
+      text-decoration:none;
+      display:inline-block;
+      font-size:13px;
+    }
+
+    /* Footer small */
+    .meta { margin-top:14px; color:var(--muted); font-size:13px }
+
+    /* Responsive */
+    @media (max-width:880px){
+      .container { grid-template-columns: 1fr; }
+      .avatar{margin:0 auto 18px auto}
+      .profile{display:flex; flex-direction:column; align-items:center; text-align:center}
+      .contact p{ text-align:center }
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <!-- LEFT: Profile card -->
+    <aside class="profile" aria-labelledby="profile-heading">
+      <!-- Replace the src with your photo URL or local file -->
+      <img class="avatar" src="D:\8 X\IMG_20240324_164520.jpg"alt="Your Name — avatar">
+      <h1 id="profile-heading" class="name">shekhar jaipale</h1>
+      <p class="role">Frontend Developer · Designer · Creator</p>
+
+      <div class="badges" aria-hidden="true">
+        <span class="badge">JavaScript</span>
+        <span class="badge">cpp</span>
+        <span class="badge">html</span>
+      </div>
+
+      <div class="contact" aria-labelledby="contact-heading">
+        <h3 id="contact-heading" style="font-size:13px;margin:0 0 6px 0">Contact</h3>
+        <p><strong>Email:</strong> <a href="shekharjaipale01@email.com">shekharjaipale01@email.com</a></p>
+        <p><strong>Location:</strong> indore, India</p>
+        <p><strong>Website:</strong> <a href="shekharjaipale01@email.com" target="_blank" rel="noopener">shekharjaipale01@email.com</a></p>
+      </div>
+
+      <div class="meta" style="text-align:center">Open to work · Available for freelance</div>
+    </aside>
+
+    <!-- RIGHT: Details -->
+    <section class="card" aria-labelledby="about-heading">
+      <h2 id="about-heading">About me</h2>
+      <p class="lead">
+        Hello — I'm <strong>shekhar jaiple</strong>. I build delightful web experiences and user-friendly interfaces.
+        I love turning design into fast, accessible websites and learning new tools along the way.
+      </p>
+
+      <div class="grid" aria-hidden="false">
+        <div class="section" aria-labelledby="skills-heading">
+          <h3 id="skills-heading" style="font-size:14px;margin:0 0 8px 0">Skills</h3>
+          <ul>
+            <li>HTML, CSS, JavaScript (ES6+)</li>
+            <li>React, Next.js</li>
+            <li>Responsive & accessible UI</li>
+          </ul>
+        </div>
+
+        <div class="section" aria-labelledby="edu-heading">
+          <h3 id="edu-heading" style="font-size:14px;margin:0 0 8px 0">Education</h3>
+          <p style="margin:0 0 8px 0; color:var(--muted)">B.tach. in Computer Science — sage University (2028)</p>
+        </div>
+
+        <div class="section" aria-labelledby="projects-heading" style="grid-column:1 / -1">
+          <h3 id="projects-heading" style="font-size:14px;margin:0 0 8px 0">Selected projects</h3>
+          <div class="projects">
+            <div class="project">
+              <div>
+                <strong>Project One</strong>
+                <div style="color:var(--muted);font-size:13px">a clock how shows digital time in real world</div>
+              </div>
+              <div>
+                <a href="D:\Users\Lenovo\Desktop\microsoft\clock\index.html" class="secondary" target="_blank" rel="noopener">View</a>
+              </div>
+            </div>
+
+            <div class="project">
+              <div>
+                <strong>Project Two</strong>
+                <div style="color:var(--muted);font-size:13px">Another small summary — tech used: React, Node.</div>
+              </div>
+              <div>
+                <a href="D:\Users\Lenovo\Desktop\microsoft\calculetor\calculator.html.html" class="secondary" target="_blank" rel="noopener">View</a>
+              </div>
+            </div>
+
+            <div style="margin-top:8px">
+              <a class="btn" href="#" id="download-cv" download="YourName-CV.pdf">⬇ Download CV</a>
+              <a class="secondary" href="mailto:you@example.com" style="margin-left:10px">Contact me</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="meta">Last updated: Oct 3, 2025</div>
+    </section>
+  </main>
+
+  <script>
+    // Small progressive enhancement: CV download placeholder.
+    document.getElementById('download-cv').addEventListener('click', function (e) {
+      // If you have a CV file, set the href attribute on the link to point to it.
+      const href = e.currentTarget.getAttribute('href');
+      if (!href || href === '#') {
+        e.preventDefault();
+        alert('Add your CV file path to the "Download CV" link in the HTML to enable direct download.');
+      }
+    });
+  </script>
+</body>
+</html>

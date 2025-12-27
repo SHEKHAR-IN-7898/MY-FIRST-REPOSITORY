@@ -1,0 +1,90 @@
+/* ==== CLOCK STYLING ==== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #fff;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #000000, #1a1a1a, #0d0d0d);
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+
+/* ==== CLOCK CONTAINER ==== */
+.container {
+    position: relative;
+}
+
+.clock {
+    width: 300px;
+    height: 300px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(46, 46, 41);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.1),
+                inset 0 0 30px rgba(255, 255, 255, 0.349);
+}
+
+/* ==== CLOCK NUMBERS ==== */
+.clock span {
+    position: absolute;
+    inset: 12px;
+    text-align: center;
+    transform: rotate(calc(30deg * var(--i)));
+}
+
+.clock span b {
+    display: inline-block;
+    transform: rotate(calc(-30deg * var(--i)));
+    font-size: 1.2em;
+    color: rgba(226, 214, 214, 0.85);
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.4);
+}
+
+/* ==== CLOCK HANDS ==== */
+.hand {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    width: 6px;
+    height: var(--h);
+    background: var(--clr);
+    border-radius: 5px;
+    transform-origin: bottom;
+    transform: rotate(0deg);
+    transition: all 0.05s ease-in-out;
+    box-shadow: 0 0 10px var(--clr);
+}
+
+.hand i {
+    display: none; /* Hidden text inside hands (h, m, s) */
+    position: absolute;
+    width: 4px;
+    height: 70px;
+    border-radius: 8px;
+    
+
+}
+
+/* ==== CLOCK CENTER ==== */
+.clock::before {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: white;
+    border-radius: 50%;
+    z-index: 20;
+    box-shadow: 0 0 10px #fff;
+}
